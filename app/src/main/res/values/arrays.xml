@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="categories">
+        <item>🍎 Фрукты</item>
+        <item>🥕 Овощи</item>
+        <item>🍓 Ягоды</item>
+        <item>🥤 Напитки</item>
+    </string-array>
+
+    <string-array name="fruits">
+        <item>🍎 Яблоки</item>
+        <item>🍌 Бананы</item>
+        <item>🍊 Апельсины</item>
+        <item>🍐 Груши</item>
+    </string-array>
+
+    <string-array name="vegetables">
+        <item>🍅 Помидоры</item>
+        <item>🥒 Огурцы</item>
+        <item>🥕 Морковь</item>
+        <item>🥔 Картофель</item>
+    </string-array>
+
+    <string-array name="berries">
+        <item>🍓 Клубника</item>
+        <item>🍇 Малина</item>
+        <item>🫐 Черника</item>
+        <item>🍒 Смородина</item>
+    </string-array>
+
+    <string-array name="drinks">
+        <item>🧃 Сок яблочный</item>
+        <item>🧃 Сок апельсиновый</item>
+        <item>🥤 Компот</item>
+        <item>🧋 Лимонад</item>
+    </string-array>
+
+    <!-- 👇 ДОБАВЬТЕ ЭТОТ МАССИВ 👇 -->
+    <string-array name="products_for_spinner">
+        <item>🍎 Яблоки</item>
+        <item>🍌 Бананы</item>
+        <item>🍊 Апельсины</item>
+        <item>🍅 Помидоры</item>
+        <item>🥒 Огурцы</item>
+        <item>🍓 Клубника</item>
+        <item>🍇 Виноград</item>
+    </string-array>
+</resources>
